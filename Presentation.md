@@ -4,7 +4,7 @@
 3.	Facility Manager: Fan, Chen Yu
 4.	Admin: Shetty, Vidisha Narendra
 5.	Repairer: Wankhade, Shantanu Rajendra
-6.	Show the Eclipse view of your project and show the organization of the project expanded so we can see .jsp and .java files.: Jenny Chen
+6.	Eclipse: Jenny Chen
 ### 9/6 A01 - Project Analysis 10 mins
 * Function Table
 1. User & Admin: Shetty, Vidisha Narendra
