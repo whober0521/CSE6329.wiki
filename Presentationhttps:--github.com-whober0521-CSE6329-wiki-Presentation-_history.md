@@ -1,5 +1,5 @@
 ### 10/11 A03 - Full App Functionality 18 mins
-1.	User: Wankhade, Shantanu Rajendra
+1.	User: Fan, Chen Yu
 2.	Admin: Shetty, Vidisha Narendra
 3.	Repairer: Chiu, Wei Kai
 4.	Facility Manager: Fan, Chen Yu
